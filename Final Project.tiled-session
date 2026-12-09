@@ -1,0 +1,20 @@
+{
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "FinalProject(Neooverse).json#Collides": {
+            "scaleInEditor": 1
+        }
+    },
+    "map.height": 87,
+    "map.lastUsedFormat": "json",
+    "map.width": 182,
+    "openFiles": [
+    ],
+    "project": "Final Project.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+    ],
+    "tileset.embedInMap": true
+}
